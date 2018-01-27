@@ -137,3 +137,14 @@ or
 -------------------------------------
 
        ./run_connector
+
+--------------------------------------
+        - Issues starting?
+          
+          pip install eventlet
+   
+          pip install pan-python
+
+          ./run_connector
+
+          *TLS1.0 is not supported by default due to the heartbleed vulnerability.  
