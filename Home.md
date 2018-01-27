@@ -1,7 +1,8 @@
 Welcome to the nuage-connector wiki!
 
 All credit goes to the Technical Business Development team!
-Please not any issues so I can resolve it.
+
+Please note any issues so I can resolve it.
 
 The connector has 4 repositors based on API version use:
     - Nuage API 3_0 - Palo Alto Networks API 7_0
