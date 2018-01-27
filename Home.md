@@ -15,9 +15,17 @@ The connector has 4 repositors based on API version use:
 
 
 -----------------------------
-Supported Domains
+Code Purpose:
 
-The code current supports 1 Nuage VSD Domain.
+    - A service that translates VM information taken from 
+     Nuage VSD into PAN-OS DAG calls
+
+
+
+Supported
+
+    - The code current supports 1 Nuage VSD Domain.
+    - VM-Series should be pre-deployed
 
 
 ----------------------------
