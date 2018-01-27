@@ -117,7 +117,9 @@ Installation:
 -----------------------------------
 
 
-       git clone https://github.com:PaloAltoNetworks/nuage-connector/ -b 4_0_8_0
+       git clone https://github.com:PaloAltoNetworks/nuage-connector -b 4_0_8_0
+or
+       git clone git@github.com:PaloAltoNetworks/nuage-connector.git (for SSH)
 
 
 ------------------------------------
