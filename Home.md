@@ -108,7 +108,7 @@ Installation:
 ---------------------------------
 
 
-     python -m virtualenv nuage-connector
+     virtualenv -p python nuage-connector
      source nuage-connector/bin/activate
 
 
