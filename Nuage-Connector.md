@@ -11,7 +11,7 @@ The connector has 4 repositors based on API version use:
     - Nuage API 4_0 - Palo Alto Networks API 8_0
     - Nuage API 5_0 - Palo Alto Networks API 8_0
    
-    - The master branch is 4_0 - 8_0
+    - The master branch is 4_0_8_0
 
 
 -----------------------------
@@ -39,9 +39,90 @@ run_connector - Inside run_connector
               curl -k --request GET --url 'https://x.x.x.x:8443/nuage/api/v4_0/domains/' --header 'Authorization: Basic R1Lwcm9vdDpkOTViOTVhNi0wMWFjLTQ0MjAtYjRjMy04NGFkOTA5Nzc4UdF=' --header 'X-Nuage-Organization: CSP' 
 
 
+        - Install Python, pip, virtualenv
+        - Clone Repository
+        - Install requirements.txt
+        - Modify run_connector
 ----------------------------
 
 Installation:
 
 -----------------------------
 
+
+     - Install Python (Ubuntu example)
+       
+       First test if python is install and if it is installed with python2.7.x go to the virtualenv install is a venv is desired
+
+
+-----------------------------
+
+
+       python --version
+
+
+-----------------------------
+
+       Dependencies
+       If unsure if dependencies are missing, do these three commands, otherwise jump to the next section 
+
+       sudo apt-get install build-essential checkinstall
+       sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev
+       sudo apt-get install python-dev
+
+
+------------------------------
+
+
+       -Install Python2.7
+
+       sudo add-apt-repository ppa:fkrull/deadsnakes
+       sudo apt-get update
+       sudo apt-get install python2.7
+
+
+-------------------------------
+
+
+      - Install PIP and virtualenv (ubuntu example)
+
+
+-------------------------------
+       
+    
+       sudo apt-get install python-setuptools python-dev build-essential
+       sudo easy_install pip 
+       sudo pip install --upgrade virtualenv 
+
+
+---------------------------------
+      - Acitvate virtual environment
+---------------------------------
+
+
+python3 -m virtualenv nuage-connector
+source nuage-connector/bin/activate
+
+
+-----------------------------------
+       - Clone nauge-connector repository
+-----------------------------------
+
+
+       git clone https://github.com:PaloAltoNetworks/nuage-connector/ -b 4_0_8_0
+
+
+------------------------------------
+        - Install requirementst.txt
+------------------------------------
+
+
+        cd to cloned director
+        pip install -r requirements.txt
+
+
+-------------------------------------
+        - Run the code after modifying run_connector
+-------------------------------------
+
+       ./run_connector
