@@ -2,7 +2,7 @@ Welcome to the nuage-connector wiki!
 
 All credit goes to the Technical Business Development team!
 
-Please note any issues so I can resolve it.
+Please note any issues so they can be resolved.
 
 The connector has 4 repositors based on API version use:
     - Nuage API 3_0 - Palo Alto Networks API 7_0
@@ -24,10 +24,18 @@ Code Purpose:
 
 
 
-Supported
+_Supported_
 
     - The code current supports 1 Nuage VSD Domain.
     - VM-Series should be pre-deployed
+
+
+_Known Issues and Work Arounds_
+
+    - The Dynamic Address Group needs to be placed in a policy to automatically update the IP addresses.  If it is not in a policy the Dynamic Address Group 
+    - Due to PEP 476 -- Enabling certificate verification by default "SSL Certificate Verify Fail" -- Self Signed Certificates will fail.  To work around this there are 2 options:
+          -- from the cli where running python code type : export PYTHONHTTPSVERIFY=0
+          -- Install the root certificate for the self-signed certificate locally
 
 
 ----------------------------
