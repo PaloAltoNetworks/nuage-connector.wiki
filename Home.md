@@ -5,13 +5,14 @@ All credit goes to the Technical Business Development team!
 Please note any issues so they can be resolved.
 
 The connector has 4 repositors based on API version use:
-    - Nuage API 3_0 - Palo Alto Networks API 7_0
+
     - Nuage API 3_0 - Palo Alto Networks API 8_0
-    - Nuage API 3_2 - Palo Alto Networks API 7_0
     - Nuage API 3_2 - Palo Alto Networks API 8_0
     - Nuage API 4_0 - Palo Alto Networks API 7_0
     - Nuage API 4_0 - Palo Alto Networks API 8_0
+    - Nuage API 4_0 - Palo Alto Networks API 8_1
     - Nuage API 5_0 - Palo Alto Networks API 8_0
+    - Nuage API 5_0 - Palo Alto Networks API 8_1
    
     - The master branch is 4_0_8_0
 
